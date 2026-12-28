@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/lrsx163/monday-alarm-v2-dec28/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
 [![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/lrsx163/monday-alarm-v2-dec28/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
 
-The Sock Got Up — a one-line Monday-morning excuse for the make.fun bounty "Monday Ate My Alarm: Your Funniest One-Line Excuse". The program writes the excuse to `/output/entry.txt`.
+The Sock Got Up — a one-line Monday-morning excuse for the make.fun bounty "Monday Ate My Alarm: Your Funniest One-Line Excuse". The program writes the 146-character excuse to `/output/entry.txt`, inside the 160-character gate.
 
 ## Run it
 
