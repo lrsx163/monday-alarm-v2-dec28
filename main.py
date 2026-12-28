@@ -1,4 +1,10 @@
-"""Write the Monday-morning excuse entry to /output/entry.txt."""
+"""Write the Monday-morning excuse entry to /output/entry.txt.
+
+The 146-character line stays inside the 160-character gate. It front-loads
+the apology and the concrete cause (a 6:30 alarm buried in laundry), then
+saves the reversal for the end: the alarm did its job for 45 minutes, just
+for one sock instead of its owner.
+"""
 
 import os
 

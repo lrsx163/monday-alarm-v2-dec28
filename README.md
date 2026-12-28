@@ -6,6 +6,13 @@
 
 The Sock Got Up — a one-line Monday-morning excuse for the make.fun bounty "Monday Ate My Alarm: Your Funniest One-Line Excuse". The program writes the 146-character excuse to `/output/entry.txt`, inside the 160-character gate.
 
+## Why this line
+
+It reads as a real Monday text: a specific time, a buried alarm, and a
+45-minute effort that heroically woke one sock while its owner slept. The
+punchline is the last image, so the excuse lands on first read within the
+160-character gate.
+
 ## Run it
 
 ```sh
